@@ -23,26 +23,6 @@ Bu projenin amacı, kameradan alınan görüntüde arka plan ile hareketli nesne
 * Hareketli nesnelerin etrafına kutu çizme
 * `q` tuşu ile uygulamadan çıkış
 
-## Kurulum
-
-Projeyi bilgisayarınıza indirin:
-
-```bash
-git clone https://github.com/kullanici-adiniz/opencv-hareket-algilama-mog2.git
-```
-
-Proje klasörüne girin:
-
-```bash
-cd opencv-hareket-algilama-mog2
-```
-
-Gerekli kütüphaneyi yükleyin:
-
-```bash
-pip install -r requirements.txt
-```
-
 ## Kullanım
 
 Projeyi çalıştırmak için:
@@ -62,8 +42,6 @@ opencv-hareket-algilama-mog2/
 │
 ├── hareket_algilama_mog2.py
 ├── README.md
-├── requirements.txt
-└── .gitignore
 ```
 
 ## Çalışma Mantığı
